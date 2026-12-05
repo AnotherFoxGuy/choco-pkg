@@ -14,6 +14,7 @@ commit:
 push:
     git push origin
 
-up:
+bup:
     choco push butler/pkg/butler.*.nupkg
+sup:
     choco push sccache/pkg/sccache.*.nupkg
